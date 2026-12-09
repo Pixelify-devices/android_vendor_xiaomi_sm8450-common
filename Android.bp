@@ -16915,6 +16915,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libwfdservice",
     owner: "xiaomi",
+    check_elf_files: false,
     strip: {
         none: true,
     },
